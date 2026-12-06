@@ -95,8 +95,3 @@ Pada halaman **Login**, tersedia tombol *Akun Cepat (Demo Peran)* untuk menguji 
 - **Calon Adopter:** `adopter@rescuepaw.id` | Password: `password123`
 
 ---
-
-## Demo Aplikasi
-
-- **Tautan Video Demo:** *(Tambahkan link Google Drive / YouTube demo aplikasi di sini)*
-- **Tangkapan Layar (Screenshots):** *(Tambahkan screenshot alur Pelapor, Peta Relawan, Katalog Adopsi, dan Ekspor PDF sebelum pengumpulan final)*
