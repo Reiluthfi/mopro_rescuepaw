@@ -123,7 +123,7 @@ class _PageTambahAdopsiState extends State<PageTambahAdopsi> {
             ),
             const SizedBox(height: 14),
             DropdownButtonFormField<String>(
-              initialValue: _jenisHewan,
+              value: _jenisHewan,
               decoration: const InputDecoration(
                 labelText: 'Jenis Hewan *',
                 prefixIcon: Icon(Icons.pets_outlined),

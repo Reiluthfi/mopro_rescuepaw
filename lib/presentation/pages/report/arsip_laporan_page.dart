@@ -7,7 +7,7 @@ import '../../../domain/model/report_model.dart';
 import '../../../domain/model/user_model.dart';
 import '../../../core/service/pdf_export_service.dart';
 import '../../../core/theme/app_theme.dart';
-import '../report/report_detail_screen.dart';
+import 'report_detail_screen.dart';
 
 class ArsipLaporanPage extends StatefulWidget {
   const ArsipLaporanPage({super.key});
@@ -201,7 +201,7 @@ class _ArsipLaporanPageState extends State<ArsipLaporanPage> {
                   children: [
                     Expanded(
                       child: DropdownButtonFormField<String>(
-                        initialValue: _selectedJenis,
+                        value: _selectedJenis,
                         isDense: true,
                         decoration: const InputDecoration(
                           labelText: 'Jenis Hewan',
@@ -220,7 +220,7 @@ class _ArsipLaporanPageState extends State<ArsipLaporanPage> {
                     const SizedBox(width: 10),
                     Expanded(
                       child: DropdownButtonFormField<ReportStatus?>(
-                        initialValue: _selectedStatus,
+                        value: _selectedStatus,
                         isDense: true,
                         decoration: const InputDecoration(
                           labelText: 'Status',
@@ -356,7 +356,7 @@ class _ArsipLaporanPageState extends State<ArsipLaporanPage> {
                             decoration: BoxDecoration(
                               color: bg,
                               borderRadius: BorderRadius.circular(20),
-                              border: Border.all(color: fg.withValues(alpha: 0.3)),
+                              border: Border.all(color: fg.withOpacity(0.3)),
                             ),
                             child: Text(
                               r.status.label,

@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../../provider/controller/auth_controller.dart';
 import '../../../core/theme/app_theme.dart';
-import '../auth/register_page.dart';
+import 'register_page.dart';
 import '../shell/main_shell.dart';
 
 class LoginPage extends StatefulWidget {
