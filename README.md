@@ -6,12 +6,12 @@
 
 ## Anggota Kelompok — Paw Patrol (Kelas SE-48-04)
 
-| No | Nama Lengkap | NIM | Peran / Kontribusi |
+| No | Nama Lengkap | NIM | 
 | :--- | :--- | :--- | :--- |
-| 1 | **Reiluthfi Shidqi Wienarya** | `103022300112` | Arsitektur Aplikasi, Manajemen Laporan & Peta Lokasi |
-| 2 | **Rosa Ardila** | `103022400022` | Autentikasi, Manajemen Peran & Profil Pengguna |
-| 3 | **Nasywa Azalia Andrean** | `103022430012` | Katalog Adopsi, Pengajuan & Tinjauan Adopsi |
-| 4 | **Rodzy Mahri Salim** | `103022400001` | Sistem Notifikasi, Pencarian/Filter & Ekspor Riwayat PDF |
+| 1 | **Reiluthfi Shidqi Wienarya** | `103022300112` | 
+| 2 | **Rosa Ardila** | `103022400022` | 
+| 3 | **Nasywa Azalia Andrean** | `103022430012` | 
+| 4 | **Rodzy Mahri Salim** | `103022400001` | 
 
 ---
 
