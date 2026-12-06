@@ -5,7 +5,7 @@ import '../../provider/controller/adoption_controller.dart';
 import '../../provider/controller/auth_controller.dart';
 import '../../../domain/model/adoption_model.dart';
 import '../../../domain/model/user_model.dart';
-import '../adoption/page_form_pengajuan.dart';
+import 'page_form_pengajuan.dart';
 
 class PageDetailHewan extends StatelessWidget {
   final String animalId;

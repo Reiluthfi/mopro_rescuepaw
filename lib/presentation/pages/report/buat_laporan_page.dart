@@ -6,7 +6,7 @@ import 'package:provider/provider.dart';
 import '../../provider/controller/auth_controller.dart';
 import '../../provider/controller/notification_controller.dart';
 import '../../provider/controller/report_controller.dart';
-import '../report/map_picker_screen.dart';
+import 'map_picker_screen.dart';
 
 class BuatLaporanPage extends StatefulWidget {
   const BuatLaporanPage({super.key});
@@ -165,7 +165,7 @@ class _BuatLaporanPageState extends State<BuatLaporanPage> {
             ),
             const SizedBox(height: 18),
             DropdownButtonFormField<String>(
-              initialValue: _jenisHewan,
+              value: _jenisHewan,
               decoration: const InputDecoration(
                 labelText: 'Jenis Hewan *',
                 prefixIcon: Icon(Icons.pets_outlined),
@@ -179,7 +179,7 @@ class _BuatLaporanPageState extends State<BuatLaporanPage> {
             ),
             const SizedBox(height: 14),
             DropdownButtonFormField<String>(
-              initialValue: _kondisi,
+              value: _kondisi,
               decoration: const InputDecoration(
                 labelText: 'Kondisi Hewan *',
                 prefixIcon: Icon(Icons.healing_outlined),
