@@ -57,7 +57,7 @@ class PdfExportService {
                   style: pw.TextStyle(
                     fontSize: 13,
                     fontWeight: pw.FontWeight.bold,
-                    color: PdfColors.orange800,
+                    color: PdfColor.fromHex('#0F766E'),
                   ),
                 ),
                 pw.Text(
@@ -66,7 +66,7 @@ class PdfExportService {
                 ),
               ],
             ),
-            pw.Divider(color: PdfColors.orange300),
+            pw.Divider(color: PdfColor.fromHex('#CCFBF1')),
             pw.SizedBox(height: 4),
           ],
         ),
@@ -74,7 +74,7 @@ class PdfExportService {
           pw.Container(
             padding: const pw.EdgeInsets.all(10),
             decoration: pw.BoxDecoration(
-              color: PdfColors.grey100,
+              color: PdfColor.fromHex('#F0F9FF'),
               borderRadius: pw.BorderRadius.circular(6),
             ),
             child: pw.Column(
