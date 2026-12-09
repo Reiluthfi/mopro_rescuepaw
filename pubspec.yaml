@@ -1,10 +1,6 @@
 name: mopro_rescuepaw
 description: "RescuePaw: a mobile application for animal rescue and adoption."
-publish_to: 'none' # Private app, prevents accidental publishing to pub.dev
-
-# version: <major.minor.patch>+<build number>
-# Bump only in the dev -> main release PR. The build number (after +)
-# is Android's versionCode and must increase with every uploaded build.
+publish_to: 'none' 
 version: 1.0.0+1
 
 environment:
@@ -15,12 +11,17 @@ dependencies:
   flutter:
     sdk: flutter
 
-
   cupertino_icons: ^1.0.8
   get: ^4.7.3
   flutter_map: ^6.1.0 
   latlong2: ^0.9.0
-
+  geolocator: ^13.0.1
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  intl: ^0.19.0
+  image_picker: ^1.1.2
+  provider: ^6.1.2
+  
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -29,11 +30,3 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-
-  # assets:
-  #   - assets/images/
-  #
-  # fonts:
-  #   - family: FontName
-  #     fonts:
-  #       - asset: assets/fonts/FontName-Regular.ttf

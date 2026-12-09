@@ -1,10 +1,24 @@
 import 'package:flutter/material.dart';
-import 'package:get/get.dart';
-
-import 'page/splash_onboarding_page.dart';
+import 'package:provider/provider.dart';
+import 'presentation/pages/onboarding/splash_onboarding_page.dart';
+import 'presentation/provider/controller/auth_controller.dart';
+import 'presentation/provider/controller/report_controller.dart';
+import 'presentation/provider/controller/adoption_controller.dart';
+import 'presentation/provider/controller/notification_controller.dart';
+import 'core/theme/app_theme.dart';
 
 void main() {
-  runApp(const RescuePawApp());
+  runApp(
+    MultiProvider(
+      providers: [
+        ChangeNotifierProvider(create: (_) => AuthController()),
+        ChangeNotifierProvider(create: (_) => NotificationController()),
+        ChangeNotifierProvider(create: (_) => ReportController()),
+        ChangeNotifierProvider(create: (_) => AdoptionController()),
+      ],
+      child: const RescuePawApp(),
+    ),
+  );
 }
 
 class RescuePawApp extends StatelessWidget {
@@ -12,15 +26,10 @@ class RescuePawApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return GetMaterialApp(
+    return MaterialApp(
       title: 'RescuePaw',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        useMaterial3: true,
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF0F766E)),
-        scaffoldBackgroundColor: Colors.white,
-      ),
-      // Alur: Splash -> Login/Register -> MainShell
+      theme: AppTheme.lightTheme,
       home: const SplashOnboardingPage(),
     );
   }
